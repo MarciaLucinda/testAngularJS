@@ -1,0 +1,13 @@
+.divuno{
+    background-color: aqua;
+}
+
+.activo{
+    background-color: green;
+    color: white;
+}
+
+.error{
+    background-color: red;
+     color: white;
+}
